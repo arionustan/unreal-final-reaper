@@ -74,4 +74,4 @@ Levels: `/Game/Final/Maps/MainMenu` (default map), `Midterm_Level`, `Endterm_Are
 
 ## Credits
 
-Made by Alinur for KBTU GameLab. Developed with AI assistance (Claude) for code and level scripting.
+Student: Alinur, KBTU GameLab.
