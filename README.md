@@ -4,7 +4,7 @@
 
 * **Unreal project (source files):** this repository, open `Ultimatum.uproject`.
 * **Packaged playable build (Windows):** [`PlayableBuild/Ultimatum_Build.zip`](PlayableBuild/Ultimatum_Build.zip). Open the file page, press *Download raw file*, unzip, run `Ultimatum.exe`. Download it from that page, not from *Code > Download ZIP*, because the build is stored in Git LFS.
-* **Gameplay video:** in the [`Video`](Video) folder. `Gameplay_Victory.mp4` is a full playthrough from the main menu to the victory screen. `Gameplay_Defeat.mp4` shows losing a life and returning to the checkpoint.
+* **Gameplay video:** in the [`Video`](Video) folder. `Gameplay_Victory.mp4` is a full playthrough from the main menu to the victory screen. `Gameplay_Defeat.mp4` shows losing all three lives, respawning at the checkpoint after the first two deaths, and the defeat screen with the restart button.
 
 Final project for **Unreal for Software Engineers, Fall 2026** (KBTU GameLab).
 Engine: **Unreal Engine 5.6.1**, C++ + Blueprints, Windows.
