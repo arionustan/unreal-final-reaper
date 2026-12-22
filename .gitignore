@@ -1,0 +1,22 @@
+# Unreal generated
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+Build/
+Windows/
+.vs/
+*.sln
+*.VC.db
+*.opensdf
+*.opendb
+*.sdf
+*.suo
+*.xcodeproj
+*.xcworkspace
+
+
+# Local only, not part of this course project
+Content/Ultimatum/
+Content/Developers/
+Binaries.zip

@@ -1,0 +1,4 @@
+# Only the packaged build goes to Git LFS, assets are regular files so "Download ZIP" works
+PlayableBuild/*.zip filter=lfs diff=lfs merge=lfs -text
+*.uasset binary
+*.umap binary
